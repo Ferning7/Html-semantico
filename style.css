@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+header {
+    background-color: black;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    border-radius: 50%;
+    height: 80px;
+    padding: 20px;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+ul li{
+    align-items: center;
+    list-style: none;
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+}
+
+.apresentacao{
+    padding: 20px;
+}
+
+.servicos{
+    padding: 20px;
+}
+
+.servicos article{
+    border: 1px solid black;
+    margin-bottom: 10px;
+    padding: 20px;
+}
+
+footer{
+    text-align: center;
+
+
+}
